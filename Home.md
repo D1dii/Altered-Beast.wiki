@@ -16,4 +16,18 @@ _Altered Beast logotype_
 
 Team Managment
 * David Lastra
+* Github:
 
+Q & A
+* Samuel
+* Github:
+
+Art and Design
+* Oliver Santos
+* Github:
+
+Code
+* Dídac García
+* Github:
+* Marina Tomas
+* Github:
