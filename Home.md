@@ -20,7 +20,7 @@ Team Managment
 
 Q & A
 * Samuel
-* Github:
+* [Github](https://github.com/Samu163)
 
 Art and Design
 * Oliver Santos
@@ -28,7 +28,7 @@ Art and Design
 
 Code
 * Dídac García
-* Github:
+* [Github:](https://github.com/D1dii)
 * Marina Tomas
 * Github:
 
