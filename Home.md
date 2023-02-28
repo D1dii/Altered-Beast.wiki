@@ -7,3 +7,8 @@ _Altered Beast logotype_
 
 # Altered Beast
 
+# Team Members
+
+Team Managment
+* David Lastra
+
