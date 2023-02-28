@@ -20,7 +20,7 @@ Team Managment
 
 Q & A
 * Samuel
-* [Github](https://github.com/Samu163)
+* [Github:](https://github.com/Samu163)
 
 Art and Design
 * Oliver Santos
