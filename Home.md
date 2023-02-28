@@ -16,7 +16,7 @@ _Altered Beast logotype_
 
 Team Managment
 * David Lastra
-* Github:
+* [Github:](https://github.com/DavidLastra8)
 
 Q & A
 * Samuel
