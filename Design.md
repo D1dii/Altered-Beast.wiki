@@ -8,5 +8,25 @@ After the final credits in the arcade version they will reveal that the whole ga
 
 In this game there are 5 levels in total, which will be analysed below. We will analyse all of the items and enemies of each different stage.
 
+## Items
+
+In this game there is only one item: the Spirit Ball.
+
+| Sprite | Name | Description |
+| ------ | ---- | ----------- |
+| ![](https://github.com/D1dii/Altered-Beast/blob/main/Spirit_Ball.PNG) | Spirit Ball | A power-up that makes the main character bigger and stronger. When he collects 3 of them he transforms into a beast depending on the level. |
+
+## Enemies
+
+Most of the names are made up because we hadn't found their official name. All the hits are calculated in base form.
+
+### Level 1
+
+| Sprite | Name | Hits | Points | Description |
+| ------ | ---- | ---- | ------ | ----------- |
+| ![](https://github.com/D1dii/Altered-Beast/blob/main/Altered%20Beast/Enemy%201.png) | Zombie | 2 | 100 | Base enemy that walks to you. If you only hit them once, they will approach you and explode making damage. |
+
+
+
 
 
