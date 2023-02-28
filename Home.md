@@ -1,1 +1,5 @@
-# Mr Beast Studios: Altered Beast (Project 1)
+# Mr Beast Studios
+
+_Mr Beast Studios logo_
+
+_Altered Beast logotype_
