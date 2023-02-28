@@ -24,7 +24,7 @@ Q & A
 
 Art and Design
 * Oliver Santos
-* Github:
+* [Github:](https://github.com/Esnaiper)
 
 Code
 * Dídac García
