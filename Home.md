@@ -11,4 +11,4 @@ _Altered Beast logotype_
 
 Team Managment
 * David Lastra
-
+ 
