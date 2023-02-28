@@ -29,7 +29,7 @@ Art and Design
 Code
 * Dídac García
 * [Github:](https://github.com/D1dii)
-* Marina Tomas
+* Marina Tomás
 * Github:
 
 ***
