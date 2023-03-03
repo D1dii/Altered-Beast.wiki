@@ -5,5 +5,5 @@ Here you can find all the music about the game
 
 [Voicelines](https://github.com/D1dii/Altered-Beast/tree/main/Voicelines) 
 
-Sound effects
+[Sound effects](https://github.com/D1dii/Altered-Beast/tree/main/Sound%20effects)
 
