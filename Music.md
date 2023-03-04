@@ -38,6 +38,8 @@
 
 **Sound effects**
 * Coin :: 01-Coin
-
+* Jump :: jump
+* punch attack :: hit-punch
+* Beast special attack :: special attack
 
 
