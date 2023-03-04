@@ -67,9 +67,9 @@ Finally, after defeating the final boss and saving the princess, we will see the
 # Sprites and images links
 **Here you can find all the UI sprites**
 
-Sprites
+[Sprites](https://github.com/D1dii/Altered-Beast/tree/main/Ui/Sprites%20Ui)
 
 
 **Here you can find the images used in the wiki**
 
-Images
+[Images](https://github.com/D1dii/Altered-Beast/tree/main/Ui/Ui%20Images)
