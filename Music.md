@@ -1,4 +1,4 @@
-### Folders
+## Folders
 Here you can find the link to the folders of the music:
 
 [Scenario Music](https://github.com/D1dii/Altered-Beast/tree/main/Scene%20music)
@@ -7,11 +7,11 @@ Here you can find the link to the folders of the music:
 
 [Sound effects](https://github.com/D1dii/Altered-Beast/tree/main/Sound%20effects)
 
-### List
+## List
 Here is a list of all the music of the game and their name files
 
 
-**Scenario**
+### Scenario
 * First Stage :: 02-Round-1_-Round-4
 * Second Stage :: 04-Round-2_-Round-5
 * Third Stage :: 04-Round-3
@@ -23,7 +23,7 @@ Here is a list of all the music of the game and their name files
 * Ending :: 08-Ending
 * Game Over :: 09-Game-Over
 
-**VoiceLines**
+### VoiceLines
 * Werewolf transformation :: howl
 * Dragon Transformation :: growl-5
 * Bear Trasformation :: growl-3
@@ -39,7 +39,7 @@ Here is a list of all the music of the game and their name files
 * Stage clear :: laughing
 * Continue with the game :: never-give
 
-**Sound effects**
+### Sound effects
 * Coin :: 01-Coin
 * Jump :: jump
 * punch attack :: hit-punch
