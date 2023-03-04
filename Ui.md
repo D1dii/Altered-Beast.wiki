@@ -18,12 +18,32 @@ Also the 2 players gameplay Ui is the same as the 1 player one
 
 ![031](https://user-images.githubusercontent.com/125267861/222895438-e1923bca-966a-45c3-a779-3c814ee296c3.png)
 
-After defeating a boss, the game will give us a 100.000 extra points for compleating the stage, this is informed by the text bellow
+After defeating a boss, the game will give us a certain amount of extra points for completing the stage, this is informed by the text below
 
 ![007](https://user-images.githubusercontent.com/125267861/222894879-8945bcd4-891c-489d-b409-13ba3bc2dcf0.png)
 
-### Life points
+And if we die, the game will show us a Game Over screen
+![021](https://user-images.githubusercontent.com/125267861/222902304-771a2b11-94b5-4ee0-91e3-5d2d65af5596.png)
 
+
+Also, after defeating a boss and going to the next stage, there is a short cutscene of each stage
+
+![4](https://user-images.githubusercontent.com/125267861/222902246-fead7fe4-d6bd-4d86-a642-056a900cc4fe.png)
+![5](https://user-images.githubusercontent.com/125267861/222902247-71118506-13f2-445e-8e50-5b032e5770e1.png)
+![6](https://user-images.githubusercontent.com/125267861/222902248-8d129b10-9a74-49bf-be43-bc5aefbaf36a.png)
+![7](https://user-images.githubusercontent.com/125267861/222902249-80dd9e17-e71f-4b5f-95eb-0832da74fdd4.png)
+![8](https://user-images.githubusercontent.com/125267861/222902250-0db63e3f-0979-4e44-93b5-87c8a81c5d96.png)
+![9](https://user-images.githubusercontent.com/125267861/222902252-1f155198-6c8b-4397-87b2-c3e0ade3f36e.png)
 
 # Credits 
-
+Finally, after defeating the final boss and saving the princess, we will see the credits, composed for one cut scene, some images of the previous stages of the game and the creators of the game
+![11](https://user-images.githubusercontent.com/125267861/222902480-f8eee7ef-7d2f-499c-a0a4-e16d9d67a0bd.png)
+![12](https://user-images.githubusercontent.com/125267861/222902481-ee961030-2676-4bee-9e30-55487d21b03b.png)
+![13](https://user-images.githubusercontent.com/125267861/222902482-8d59fd07-ec96-4a46-a778-bd9efced35e8.png)
+![14](https://user-images.githubusercontent.com/125267861/222902483-432ff8ad-f6c9-4055-921e-f57678866de0.png)
+![15](https://user-images.githubusercontent.com/125267861/222902484-abfc11ca-b36b-4133-abff-81286190aa0c.png)
+![16](https://user-images.githubusercontent.com/125267861/222902485-789f48f9-bbe4-4be4-b079-4ff4087be586.png)
+![17](https://user-images.githubusercontent.com/125267861/222902486-97951b28-6ccd-40bd-95d5-460d1780f4bd.png)
+![18](https://user-images.githubusercontent.com/125267861/222902487-b45f33fb-32dc-439e-802d-da65758e71bb.png)
+![19](https://user-images.githubusercontent.com/125267861/222902488-840e96ab-a56f-4da4-88f3-f926b5d9f782.png)
+![10](https://user-images.githubusercontent.com/125267861/222902489-2feeec7d-ba47-4693-b53f-cc87ad61415b.png)
