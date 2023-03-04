@@ -26,7 +26,7 @@ Also, the 2 players gameplay Ui is the same as the 1 player one.
 ![031](https://user-images.githubusercontent.com/125267861/222895438-e1923bca-966a-45c3-a779-3c814ee296c3.png)
 
 
-After defeating a boss, the game will give us a certain amount of extra points for completing the stage, this is informed by the text below
+After defeating a boss, the game will give us a certain amount of extra points for completing the stage, this is informed by the text below.
 
 ![007](https://user-images.githubusercontent.com/125267861/222894879-8945bcd4-891c-489d-b409-13ba3bc2dcf0.png)
 
@@ -36,7 +36,7 @@ And if we die, the game will show us a Game Over screen.
 ![021](https://user-images.githubusercontent.com/125267861/222902304-771a2b11-94b5-4ee0-91e3-5d2d65af5596.png)
 
 
-Also, after defeating a boss and going to the next stage, there is a short cutscene of each stage
+Also, after defeating a boss and going to the next stage, there is a short cutscene of each stage.
 
 ![4](https://user-images.githubusercontent.com/125267861/222902246-fead7fe4-d6bd-4d86-a642-056a900cc4fe.png)
 ![5](https://user-images.githubusercontent.com/125267861/222902247-71118506-13f2-445e-8e50-5b032e5770e1.png)
