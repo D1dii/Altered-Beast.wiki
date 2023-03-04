@@ -26,7 +26,7 @@ Here is a list of all the music of the game and their name files
 ### VoiceLines
 * Werewolf transformation :: howl
 * Dragon Transformation :: growl-5
-* Bear Trasformation :: growl-3
+* Werebear Trasformation :: growl-3
 * Tiger Transformation :: growl-4
 * Power up Voiceline :: Power up
 * Start voiceline :: rise
