@@ -11,6 +11,7 @@ After we press start we will see a cinematic of the main character reviving from
 ![Inital text](https://user-images.githubusercontent.com/125267861/222893963-40045759-c8a4-4e9c-add5-bae38ec1dd7e.png)
 
 # In Game UI and UI analysis
+![029](https://user-images.githubusercontent.com/125267861/222894105-a37b7fb4-e960-4bd7-8d53-7bfda369d2cb.png)
 
 # Credits and final score
 
