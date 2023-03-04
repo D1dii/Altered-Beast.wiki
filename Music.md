@@ -21,13 +21,23 @@
 * Game Over :: 09-Game-Over
 
 **VoiceLines**
-* Werewolf transform :: howl
+* Werewolf transformation :: howl
+* Dragon Transformation :: growl-5
+* Bear Trasformation :: growl-3
+* Tiger Transformation :: growl-4
 * Power up Voiceline :: Power up
 * Start voiceline :: rise
+* Taking damage :: ha
+* Taking damage 2 ::  grunt 2
 * Death voiceline :: scream-2 / scream
+* Death voiceline 2 :: grunt
 * Start bossfight :: welcome
-* Continue with the game :: never-give
+* Boss defeated :: growl / growl-2
 * Stage clear :: laughing
-* 
+* Continue with the game :: never-give
+
+**Sound effects**
+* Coin :: 01-Coin
+
 
 
