@@ -1,5 +1,5 @@
-## List
-**Here you can find the link to the folders of the music:**
+### Folders
+Here you can find the link to the folders of the music:
 
 [Scenario Music](https://github.com/D1dii/Altered-Beast/tree/main/Scene%20music)
 
@@ -7,7 +7,8 @@
 
 [Sound effects](https://github.com/D1dii/Altered-Beast/tree/main/Sound%20effects)
 
-**Here is a list of all the music of the game and their name files**
+### List
+Here is a list of all the music of the game and their name files
 
 
 **Scenario**
