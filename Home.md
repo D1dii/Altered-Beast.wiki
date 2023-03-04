@@ -35,3 +35,5 @@ Code
 ***
 # Index
 
+- [Design](https://github.com/D1dii/Altered-Beast/wiki/Design)
+
