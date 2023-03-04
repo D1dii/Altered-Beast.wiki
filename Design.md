@@ -89,11 +89,13 @@ In _Altered Beast_ your main objective is to cross the 5 stages that represent d
 
 _Altered Beast_ is a pretty difficult game. Even thoug it has only 5 stages, the enemies do a great amount of damage and the controls aren't the best. Also, it has no checkpoints in the entire game, so you have to complete it with only 2 lifes. All of that makes _Altered Beast_ a really hard videogame, despite his short duration. However, this characteristic is really common in arcade games.
 
+# Mechanics
+
 ## Movement
 
 ### Player movement
 
-The player has simple movements: he can walk right or left, he can crouch to avoid attacks and he can jump in to different heights depending if we only press the jump button or up + jump button.
+The player has simple movements: he can walk right or left, he can crouch to avoid attacks and he can jump to achieve other platforms or attacking flying enemies.
 
 ### Enemies
 
@@ -123,6 +125,40 @@ Every transformation has 2 powerful attacks, in this case they are:
 - Dash attack: A dash that travel a great distance of the screen breaking through the enemies and doing so much damage.
 
 ### Weredragon
+
+- Laser attack: The player launches a lightning from his mouth.
+- Electric attack: Many lightnings emerge from the player's body doing an area attack around him.
+
+### Werebear
+
+- Rock breath: The player launches an special breath that causes damage and turns the enemies in rocks.
+- Rolling jump: The player jumps shrinking into a form similar to a ball and rolls causing damage.
+
+### Weretiger
+
+- Energy ball: An attack that launches an energy ball that cross the screen making waves and causing damage.
+- Vertical dash: The player makes a dash that travels the whole screen vertically breaking through the enemies.
+
+### Golden Werewolf
+
+In this form, the player has the same abilities as the first transformation but they are more powerful.
+
+## Hit points, Lives and Score
+
+The player has 2 lifes in total for completing the game, visibles at the top-left of the screen. However, each of these lifes has 3 blue health bars that must disappear to lose a life. Also, each blue healt bar has 4 states: blue if it's complete, yellow when is a bit damaged, orange when is half-damaged and red when is very damaged. Depending on the enemy the player will lose more or less health.
+
+Killing enemies will give you points, depending on the enemy you will earn more or less points. At the end of each stage, you will receive 100000 points for defeating the boss.
+
+# Controls
+
+_Altered Beast_ only has 5 different inputs to control the game. 
+
+- The Joystick, enables to move horizontally and crouching. The up-direction is not available.
+- Start button
+- Jump button
+- A attack button
+- B attack button
+
 
 
 
