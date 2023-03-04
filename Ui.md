@@ -13,11 +13,17 @@ After we press start, we will see a cinematic of the main character reviving fro
 # In Game UI and UI analysis
 Now on the game, the Ui is very simplified, it only has just a few elements as the amount of life, the current life points of the players; the scores and the credits and even the 2 players text, in the image below we can see the entire analysis.
 ![HUD_Analysis](https://user-images.githubusercontent.com/125267861/222894871-ff2c6b62-f407-4453-86a5-b6d35f49b7fe.png)
+
+Also the 2 players gameplay Ui is the same as the 1 player one
+
+![031](https://user-images.githubusercontent.com/125267861/222895438-e1923bca-966a-45c3-a779-3c814ee296c3.png)
+
+After defeating a boss, the game will give us a 100.000 extra points for compleating the stage, this is informed by the text bellow
+
 ![007](https://user-images.githubusercontent.com/125267861/222894879-8945bcd4-891c-489d-b409-13ba3bc2dcf0.png)
 
-![HUD](https://user-images.githubusercontent.com/125267861/222894215-80c2059d-20ea-4d34-ab05-f39f716c1e9b.png)
 ### Life points
 
 
-# Credits and final score
+# Credits 
 
