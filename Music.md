@@ -21,5 +21,13 @@
 * Game Over :: 09-Game-Over
 
 **VoiceLines**
+* Werewolf transform :: howl
+* Power up Voiceline :: Power up
+* Start voiceline :: rise
+* Death voiceline :: scream-2 / scream
+* Start bossfight :: welcome
+* Continue with the game :: never-give
+* Stage clear :: laughing
+* 
 
 
