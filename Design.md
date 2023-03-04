@@ -81,6 +81,51 @@ Most of the names are made up because we hadn't found their official name. All t
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Rammus.png) | Rammus | 2 | 100 | He walks slowly until you are in his vision range. Then, he rolls really fast towards the player. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Boss%20Sprites/Neff.png) | Neff | 60 | 100000 | Is the ruler of the Underworld. He's a big rhino that tackles the player. You can only access to him with the beast form. |
 
+# Gameplay
+
+In _Altered Beast_ your main objective is to cross the 5 stages that represent different parts of the Underworld in order to defeat Neff and save Athenea. To achieve that, the player will have to defeat all kind of enemies and every boss, big monsters that work under the rules of Neff. However, we have an special ability that will make easier our goal: Metamorphosis. Each time we get an Spirit Ball from the Blue Cerberos, we will grow bigger and stronger. At the moment we consume 3 of them, we will transform into a powerful beast depending on the stage we are playing. This will give us special powers that allow us to defeat every enemy in our path.
+
+## Difficulty
+
+_Altered Beast_ is a pretty difficult game. Even thoug it has only 5 stages, the enemies do a great amount of damage and the controls aren't the best. Also, it has no checkpoints in the entire game, so you have to complete it with only 2 lifes. All of that makes _Altered Beast_ a really hard videogame, despite his short duration. However, this characteristic is really common in arcade games.
+
+## Movement
+
+### Player movement
+
+The player has simple movements: he can walk right or left, he can crouch to avoid attacks and he can jump in to different heights depending if we only press the jump button or up + jump button.
+
+### Enemies
+
+Each enemy moves in different forms and speeds. Some as the Zombies walk really slow towards you, others like the Goats or the Slimes jump and some of them can fly or even roll.
+
+## Abilities
+
+The player has different abilities and attacks depending if he's in human mode or beast mode.
+
+### Human
+
+In this form, the most basic one, he can do different attacks.
+- Normal punch
+- Air punch (jumping and punching)
+- Under punch (crouching and punching)
+- Normal kick
+- Air kick (jumping and kicking)
+- Under kick (crouching and kicking)
+
+Normally, the kick is more useful because it has more range than the punch.
+
+### Werewolf
+
+Every transformation has 2 powerful attacks, in this case they are:
+
+- Projectile punch: A powerful punch that launches an energy wave that causes a lot of damage.
+- Dash attack: A dash that travel a great distance of the screen breaking through the enemies and doing so much damage.
+
+### Weredragon
+
+
+
 
 
 
