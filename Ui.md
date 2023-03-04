@@ -60,5 +60,6 @@ Finally, after defeating the final boss and saving the princess, we will see the
 
 
 # Sprites
-* Here you can find all the UI sprites
+* Here you can find all the UI sprites 
+
 Sprites
