@@ -37,6 +37,7 @@ Also, after defeating a boss and going to the next stage, there is a short cutsc
 Finally, after defeating the final boss and saving the princess, we will see the credits, composed for one cut scene, some images of the previous stages of the game and the creators of the game
 
 ![10](https://user-images.githubusercontent.com/125267861/222902489-2feeec7d-ba47-4693-b53f-cc87ad61415b.png)
+
 ![11](https://user-images.githubusercontent.com/125267861/222902480-f8eee7ef-7d2f-499c-a0a4-e16d9d67a0bd.png)
 ![12](https://user-images.githubusercontent.com/125267861/222902481-ee961030-2676-4bee-9e30-55487d21b03b.png)
 ![13](https://user-images.githubusercontent.com/125267861/222902482-8d59fd07-ec96-4a46-a778-bd9efced35e8.png)
