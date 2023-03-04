@@ -15,7 +15,7 @@ After we press start, we will see a scene of the main character reviving from a 
 
 ![Inital text](https://user-images.githubusercontent.com/125267861/222893963-40045759-c8a4-4e9c-add5-bae38ec1dd7e.png)
 
-# In Game UI and UI analysis
+# In Game UI and HUD analysis
 Now on the game, the Ui is very simplified, it only has just a few elements as the amount of life, the current life points of the players; the scores and the credits and even the 2 players text, in the image below we can see the entire analysis.
 
 ![HUD_Analysis](https://user-images.githubusercontent.com/125267861/222894871-ff2c6b62-f407-4453-86a5-b6d35f49b7fe.png)
