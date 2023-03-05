@@ -115,7 +115,7 @@ Head
 
 ![SPRITES](https://user-images.githubusercontent.com/93391229/222979820-8e5ce2fd-2744-4926-8295-608f803d0e15.png)
 
-Misterous enemy
+Mysterious enemy
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979844-c57bfa62-fd5e-4b6b-9eb2-eb89f56c00ee.png)
 
