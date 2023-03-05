@@ -15,6 +15,9 @@ Altered Beast is a classic arcade-style action game developed by [Sega](https://
 
 The game takes place in ancient Greece, and the player controls a warrior who is brought back to life by Zeus to rescue Athena, who has been kidnapped by the demon god Neff. The game has five levels, and the player character gains the ability to transform into various "Altered Beasts" (hence the name of the game) by collecting power-ups.
 
+![gameplay2](https://user-images.githubusercontent.com/125266769/222959004-79c86ead-84f4-4259-a8c1-cddced83cd46.png)
+![gamplay](https://user-images.githubusercontent.com/125266769/222959007-7e6af0d1-74c6-4276-8e7f-d9a118fd7ae6.jpg)
+
 ***
 
 # Team Members
