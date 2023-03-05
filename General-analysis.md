@@ -6,6 +6,10 @@ The game's graphics are impressive, considering the limitations of the technolog
 The gameplay mechanics of Altered Beast are relatively simple but effective. The player must fight their way through levels, defeating bosses and collecting power-ups to transform into various beasts. The game's difficulty level increases as the player progresses, providing a challenging experience for players. The overall experience for the player is enjoyable, with the game's storyline, graphics, sound effects, and gameplay mechanics all working together to create a unique and immersive experience.
 In conclusion, Altered Beast is a classic arcade game that has stood the test of time. Its storyline, graphics, sound effects, and gameplay mechanics all work together to create a unique and immersive experience for players. The game's use of mythology and fantasy elements provides a refreshing change of pace from other arcade games of its time. Altered Beast remains a beloved classic for gamers, and its influence can still be seen in modern games today.
 
+
+https://user-images.githubusercontent.com/125266769/222975253-96f4ca95-df1b-4eaa-9e46-e5b032da9763.mp4
+
+
 ***
 
 # The altered beast story
