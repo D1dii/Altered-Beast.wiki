@@ -41,5 +41,6 @@ Code
 - [Design](https://github.com/D1dii/Altered-Beast/wiki/Design)
 - [Music](https://github.com/D1dii/Altered-Beast/wiki/Music)
 - [Ui](https://github.com/D1dii/Altered-Beast/wiki/Ui)
+- Art
 
 
