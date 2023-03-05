@@ -18,4 +18,8 @@ You can play the game offline, but you are limited to not being able to rewind a
 # History
 Developed by Sega, the game has a rich history that has contributed to its success.
 The Altered Beast franchise was first released in 1988 as an arcade game. It was developed by Sega and designed by Makoto Uchida. The game was later released on various home consoles such as the Sega Genesis, Master System, and Game Gear. One of the key features that made Altered Beast popular among players was its unique gameplay mechanics. The game allowed players to transform into various beasts, each with their own unique abilities. The game also featured side-scrolling action, which was a popular gaming genre at the time.
-Altered Beast had a significant impact on the gaming industry, particularly in the arcade scene. The game's success led to the development of sequels and spin-offs, such as Altered Beast: Guardian of the Realms and Altered Beast Rider. The game's legacy can also be seen in various pop culture references, such as its appearance in the animated TV series, The Simpsons. Today, Altered Beast remains a beloved classic among retro gamers.
+Altered Beast had a significant impact on the gaming industry, particularly in the arcade scene. The game's success led to the development of sequels and spin-offs, such as Altered Beast: Guardian of the Realms and Altered Beast Rider. The game's legacy can also be seen in various pop culture references, such as its appearance in the animated TV series, The Simpsons. Some of the different versions from the arcade one are:
+    * Altered Beast (Sega Genesis)
+    * Altered Beast (Sega Master System)
+    * Altered Beast (NES)
+    * Altered Beast (PC Engine)
