@@ -63,29 +63,44 @@ Our Sprite Sheets are ordered by Sequence, Common, and Stages
 # Common
 
 endscreen
+
 ![endscreen](https://user-images.githubusercontent.com/93391229/222979694-e0b16d23-ac7b-458e-bdc6-cc6b0ace3154.png)
+
 protagonist
+
 ![protagonist](https://user-images.githubusercontent.com/93391229/222979696-6089dd9c-0f4c-4174-ba31-c3936584bcd3.png)
+
 transformation
+
 ![transformation](https://user-images.githubusercontent.com/93391229/222979698-c2a84fb7-14e1-4de3-8ce3-aef1ba16c481.png)
+
 UI
+
 ![UI](https://user-images.githubusercontent.com/93391229/222979699-bee58fd8-8cbc-4d3e-a9a8-b857ffc103de.png)
 
 # Sequences
 
 intro game
+
 ![intro game](https://user-images.githubusercontent.com/93391229/222979746-98bcba14-26f7-4294-a13e-149eb106280f.png)
+
 intro sega
+
 ![intro sega](https://user-images.githubusercontent.com/93391229/222979747-aa9f1f54-a345-4f67-9365-2a9315139b25.png)
+
 intro tutorial
+
 ![intro tutorial](https://user-images.githubusercontent.com/93391229/222979748-a1691930-46ee-4ff8-8adf-e87883dd8701.png)
+
 main title
+
 ![main title](https://user-images.githubusercontent.com/93391229/222979749-e51025a3-d9ad-4387-a046-31df5038eba8.png)
 
 # Stage Sprites
 # Stage Sprite 1
 
 Boss
+
 ![47703](https://user-images.githubusercontent.com/93391229/222979799-209e6a99-bcc0-49c0-b52d-b370fcfcf3da.png)
 
 End
