@@ -99,7 +99,7 @@ main title
 # Stage Sprites
 # Stage Sprite 1
 
-Boss
+Aggar
 
 ![47703](https://user-images.githubusercontent.com/93391229/222979799-209e6a99-bcc0-49c0-b52d-b370fcfcf3da.png)
 
@@ -107,7 +107,7 @@ End
 
 ![Screenshot_7](https://user-images.githubusercontent.com/93391229/222979805-2b512aca-847d-4489-bcf5-51b998966648.png)
 
-Green Demon
+Grave Master
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979816-6d3e7311-441f-43ce-84ce-426625a21f0c.png)
 
@@ -119,30 +119,30 @@ Mysterious enemy
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979844-c57bfa62-fd5e-4b6b-9eb2-eb89f56c00ee.png)
 
-Wolf
+Three-headed Wolves
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979853-62a09c39-8ab2-4e5a-a124-941db4c7afac.png)
 
-Yellow Dragon
+Skinny Orcus
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979855-0907b3a9-2d7b-4bdd-a314-fc19b1c683df.png)
 
-Zombie
+Slow Foot
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979869-423e5c01-afff-483d-9a66-5c3c1cf77a94.png)
 
-Zombie 2
+Headless Horror
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980141-8792ea45-1c2e-45ec-9b42-a8065f52553c.png)
 
 
 # Stage Sprite 2
 
-Boss
+Octeyes
 
 ![47704](https://user-images.githubusercontent.com/93391229/222979901-a3b95c96-2d82-4c66-bb51-df21bf1a239a.png)
 
-Dragon
+Rattle Tail
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979907-370a81b4-b557-4c3b-896e-ac997b4595eb.png)
 
@@ -151,21 +151,21 @@ End
 ![Screenshot_3](https://user-images.githubusercontent.com/93391229/222980124-104effdd-ad18-4dec-a968-7a26cf7ff26f.png)
 
 
-Green Ball
+Chicken Stinger
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979920-32c02008-64f4-4174-a0c3-e3a3b3d26429.png)
 
-Purple Ball
+Round Leech
 
 ![Screenshot_1](https://user-images.githubusercontent.com/93391229/222979928-84f92284-d798-4af5-a0d8-97b36533cbf5.png)
 
-Wolf 2
+Three-headed Wolves
 
 ![Screenshot_1(1)](https://user-images.githubusercontent.com/93391229/222979935-5aea04bc-6a9e-469d-9c8c-fa676222e255.png)
 
 # Stage Sprite 3
 
-Bee
+Cave Needle
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979963-39bfee10-ec42-48cf-a2f4-493ed5f153af.png)
 
@@ -173,7 +173,7 @@ End
 
 ![Screenshot_1](https://user-images.githubusercontent.com/93391229/222979973-09adfe79-3dbe-4e70-afd0-63f1eb2b2d8b.png)
 
-Turtle
+Rock Turtle
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979981-4723caee-c511-44e2-bb79-175c3063a04c.png)
 
@@ -183,13 +183,13 @@ End
 
 ![Screenshot_1](https://user-images.githubusercontent.com/93391229/222980002-1b3189ad-b150-4dba-9d9f-9600a8230ef3.png)
 
-Flying demon
+Hammer Demon
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980009-3940b9ce-e31f-4c15-b806-2af614ee7e35.png)
 
 # Stage Sprite 5
 
-Ball Spike
+Saw Fish
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980024-fffa99cb-ecbb-4b73-ac3f-e92914944dc1.png)
 
@@ -197,15 +197,15 @@ End
 
 ![Screenshot_4](https://user-images.githubusercontent.com/93391229/222980033-38cc3fe4-ed32-412d-ae4c-6af619582156.jpg)
 
-Goat
+Gory Goat
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980039-6e723654-b31e-4c71-83a0-7f8ceacd153c.png)
 
-Iron punch
+Bad Boar
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980044-bb968dcd-17a0-48a1-ad46-c735fb1c8d0b.png)
 
-Unicorn
+Dark Unicorn
 
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222980049-f1e1ce44-bfe1-47e6-b9e7-e115b2ade112.png)
 
