@@ -19,3 +19,18 @@ Altered Beast was developed by Makoto Uchida. He took inspiration for the game f
 # The business model of altered beast
 Jackson's affection for Sega wasn't merely business, however; he was genuinely a fan of the company and owned several Sega arcade machines. He was also keen on Altered Beast, as a fun anecdote from former Sega of American Head of Marketing Al Nilsen reveals.
 This is an amazing game, it’s fun, has good graphics (for the time, this was made in 1989), and deserves better treatment. You can play the game offline, but you are limited to not being able to rewind and save. The problem is the ads (as all mobile games are), however. You can’t even save without viewing an ad! Not only that, but the game gives you an ad often when you pause! Sega, remove these issues, and I will bump this up to 5 stars.
+
+# Technical Profile
+The System 16 arcade board allowed for detailed and colorful graphics, which were further enhanced by the use of multiple layers of scrolling backgrounds. The game's character sprites were also well-detailed and animated, adding to the overall visual appeal of the game.
+The game's sound hardware was powered by the Yamaha YM2151 sound chip, which was a popular sound chip used in many arcade games of the time. The chip allowed for high-quality sound effects and music. Some systems, like most Data East motherboards, can run at two or more resolutions depending on the type of game. The best looking games from the 90's use a horizontal pixel clock of 320x240 or higher to increase the resolution.
+
+***
+
+# History
+Developed by Sega, the game has a rich history that has contributed to its success.
+The Altered Beast franchise was first released in 1988 as an arcade game. It was developed by Sega and designed by Makoto Uchida. The game was later released on various home consoles such as the Sega Genesis, Master System, and Game Gear. One of the key features that made Altered Beast popular among players was its unique gameplay mechanics. The game allowed players to transform into various beasts, each with their own unique abilities. The game also featured side-scrolling action, which was a popular gaming genre at the time.
+Altered Beast had a significant impact on the gaming industry, particularly in the arcade scene. The game's success led to the development of sequels and spin-offs, such as Altered Beast: Guardian of the Realms and Altered Beast Rider. The game's legacy can also be seen in various pop culture references, such as its appearance in the animated TV series, The Simpsons. Some of the different versions from the arcade one are:
+* Altered Beast (Sega Genesis)
+* Altered Beast (Sega Master System)
+* Altered Beast (NES)
+* Altered Beast (PC Engine)
