@@ -166,6 +166,7 @@ Wolf 2
 # Stage Sprite 3
 
 Bee
+
 ![47766 (1)](https://user-images.githubusercontent.com/93391229/222979963-39bfee10-ec42-48cf-a2f4-493ed5f153af.png)
 
 End
