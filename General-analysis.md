@@ -12,6 +12,8 @@ In conclusion, Altered Beast is a classic arcade game that has stood the test of
 The first suite, The Tale of the Altered Beast, explores themes of temptation and tells of a human who stumbles on a mystical human/beast hybrid creature dubbed the Altered Beast. The story starts with the pursuit of the human being, who slowly takes an interest in the idea of being altered – something considered taboo in the human's society. The perspective then changes to the Altered Beast itself, who is filled with murderous intentions. Confronted by the Beast, the human experiences a craving for power and slowly succumbs to the temptation of becoming altered. Accepting their mutual fate, the beast and human merge, creating a newly altered beast, who now craves even more flesh. However, the Altered Beast suffers greatly from absorbing another consciousness – it loses track of its identity and eventually dies of insanity, decaying into the earth.
 Altered Beast was developed by Makoto Uchida. He took inspiration for the game from The Howling and the music video for the Michael Jackson song "Thriller", as well as movies by Ray Harryhausen, and chose the Greek setting for the powerful characters he had in mind. Uchida admitted that he struggled during production because it was his first game he developed, and so he leaned on his lead programmer to help create balance in the gameplay.
 
+![WhatsApp Image 2023-03-05 at 14 23 04](https://user-images.githubusercontent.com/125266769/222963179-6046a94e-9532-4bd6-a139-e8ee9debbf1c.jpeg)
+
 ***
 
 # The business model of altered beast
