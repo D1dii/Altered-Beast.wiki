@@ -38,7 +38,7 @@ Code
 * Dídac García
 * [Github:](https://github.com/D1dii)
 * Marina Tomás
-* Github:
+* [Github:](https://github.com/Marina-source)
 
 ***
 # Index
