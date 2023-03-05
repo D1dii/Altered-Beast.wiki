@@ -1,6 +1,7 @@
 # Mr Beast Studios
 
-![logo proyecto](https://user-images.githubusercontent.com/125266769/222976478-89f9828f-7952-44ff-afd8-bdda7cebb786.png)
+![imagen_2023-03-05_183840657](https://user-images.githubusercontent.com/125266769/222976560-20855ae4-b964-4669-8aba-5ed6752295ac.png)
+
 _Mr Beast Studios logotype_
 
 ***
