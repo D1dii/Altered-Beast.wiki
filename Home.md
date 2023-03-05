@@ -43,7 +43,7 @@ Code
 ***
 # Index
 
-- 
+- [General analysis](https://github.com/D1dii/Altered-Beast/wiki/General-analysis)
 - [Design](https://github.com/D1dii/Altered-Beast/wiki/Design)
 - [Music](https://github.com/D1dii/Altered-Beast/wiki/Music)
 - [Ui](https://github.com/D1dii/Altered-Beast/wiki/Ui)
