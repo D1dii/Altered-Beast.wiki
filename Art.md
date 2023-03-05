@@ -216,14 +216,7 @@ Each level depicts a dark ambient without any narrative structure correlation. T
 
 ![normal](https://user-images.githubusercontent.com/93391229/222979125-ca5f1a01-062b-4036-b022-0bda25c540f9.png)
 
-This stage is set in a graveyard where its dark setting is fueled by tombstones and gravestones. The ominous fog of this level adds to the spookiness of the atmosph
-![endscreen](https://user-images.githubu
-![endscreen](https://user-images.githubusercontent.com/93391229/222979650-6be06cc5-c014-494e-b481-1a607666b7dd.png)
-![protagonist](https://user-images.githubusercontent.com/93391229/222979652-026eae8b-51fa-4b14-86d5-1a90930df848.png)
-![transformation](https://user-images.githubusercontent.com/93391229/222979653-b6d52d17-2696-48c1-9d18-3ea66779dddb.png)
-![UI](https://user-images.githubusercontent.com/93391229/222979654-00434e13-08f0-420e-b7c2-93b155aa07eb.png)
-sercontent.com/93391229/222979474-7f867a05-fb09-4b70-b8e0-48a93f544d6a.png)
-ere.
+This stage is set in a graveyard where its dark setting is fueled by tombstones and gravestones. The ominous fog of this level adds to the spookiness of the atmosphere.
 
 ![boss](https://user-images.githubusercontent.com/93391229/222979140-e8e28735-dea8-45f0-9bfb-058e2ff9fd20.png)
 
