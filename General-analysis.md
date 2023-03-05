@@ -18,7 +18,9 @@ Altered Beast was developed by Makoto Uchida. He took inspiration for the game f
 
 # The business model of altered beast
 Jackson's affection for Sega wasn't merely business, however; he was genuinely a fan of the company and owned several Sega arcade machines. He was also keen on Altered Beast, as a fun anecdote from former Sega of American Head of Marketing Al Nilsen reveals.
-This is an amazing game, it’s fun, has good graphics (for the time, this was made in 1989), and deserves better treatment. You can play the game offline, but you are limited to not being able to rewind and save. The problem is the ads (as all mobile games are), however. You can’t even save without viewing an ad! Not only that, but the game gives you an ad often when you pause! Sega, remove these issues, and I will bump this up to 5 stars.
+You can play the game offline, but you are limited to not being able to rewind and save.
+
+***
 
 # Technical Profile
 The System 16 arcade board allowed for detailed and colorful graphics, which were further enhanced by the use of multiple layers of scrolling backgrounds. The game's character sprites were also well-detailed and animated, adding to the overall visual appeal of the game.
