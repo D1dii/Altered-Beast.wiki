@@ -5,6 +5,9 @@ _Mr Beast Studios logotype_
 ***
 
 # Game Title
+![logo](https://user-images.githubusercontent.com/125266769/222957494-f8e5a502-8eca-46e5-950f-0d5a5eb6ef1b.PNG)
+
+
 _Altered Beast logotype_
 
 # Altered Beast
@@ -36,4 +39,5 @@ Code
 # Index
 
 - [Design](https://github.com/D1dii/Altered-Beast/wiki/Design)
+
 
