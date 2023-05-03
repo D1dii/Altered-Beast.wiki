@@ -24,7 +24,7 @@ All the hits are calculated in base form.
 
 | Sprite | Name | Hits | Points | Description |
 | ------ | ---- | ---- | ------ | ----------- |
-| ![](https://github.com/D1dii/Altered-Beast/blob/main/Altered%20Beast/Enemy%201.png) | Slow Foot | 2 | 100 | Base enemy that walks to you. If you only hit them once, they will approach you and explode making damage. |
+| ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Zombie.png) | Slow Foot | 2 | 100 | Base enemy that walks to you. If you only hit them once, they will approach you and explode making damage. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/No%20Skull.png) | Headless Horror | 2 | 100 | Base enemy that walks to you. When you are in his attack range he will punch you. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Mini%20Cerberos.png) | Three-headed Wolf | 1 | 1000 | A dog with two heads that cross the screen damaging you. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Blue%20Cerberos.png) | Albino Three-headed Wolf | 1 | 1000 | It acts the same as the Mini Cerberos, but when you defeat him he will drop a Spirit Ball. |
@@ -59,7 +59,7 @@ All the hits are calculated in base form.
 
 | Sprite | Name | Hits | Points | Description |
 | ------ | ---- | ---- | ------ | ----------- |
-| ![](https://github.com/D1dii/Altered-Beast/blob/main/Altered%20Beast/Enemy%201.png) | Slow Foot | 2 | 100 | Base enemy that walks to you. If you only hit them once, they will approach you and explode making damage. They resist more damage in this stage. |
+| ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Zombie.png) | Slow Foot | 2 | 100 | Base enemy that walks to you. If you only hit them once, they will approach you and explode making damage. They resist more damage in this stage. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/No%20Skull.png) | Headless Horror | 2 | 100 | Base enemy that walks to you. When you are in his attack range he will punch you. They resist more damage in this stage. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Mini%20Cerberos.png) | Three-headed Wolf | 1 | 1000 | A dog with two heads that cross the screen damaging you. |
 | ![](https://github.com/D1dii/Altered-Beast/blob/main/Enemy%20Sprites/Blue%20Cerberos.png) | Albino Three-headed Wolf | 1 | 1000 | It acts the same as the Mini Cerberos, but when you defeat him he will drop a Spirit Ball. |
